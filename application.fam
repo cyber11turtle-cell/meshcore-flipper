@@ -1,0 +1,25 @@
+# MeshCore Application Manifest
+
+App(
+    appid="meshcore",
+    name="MeshCore",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="meshcore_app",
+    stack_size=4 * 1024,
+    fap_category="SubGHz",
+    fap_version="3.0",
+    fap_icon="meshcore_icon.png",
+    fap_description="Mesh network communication with channel aliases and encryption",
+    fap_author="MeshCore Team",
+    fap_weburl="https://github.com/meshcore/flipper",
+    requires=[
+        "gui",
+        "storage",
+        "dialogs",
+        "notification",
+        "subghz",
+    ],
+    provides=[],
+    sources=["*.c"],
+    fap_libs=["mbedtls"],
+)
